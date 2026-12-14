@@ -371,7 +371,7 @@
       <div class="meta-grid" aria-label="Policy information">
         <div class="meta-card">
           <span>Effective date</span>
-          <strong>June 1, 2026</strong>
+          <strong>December 14, 2026</strong>
         </div>
         <div class="meta-card">
           <span>App</span>
@@ -440,7 +440,9 @@
         </p>
         <h3>Information accessed by the app</h3>
         <ul>
-          <li><strong>Camera/flashlight access:</strong> Used only to control torch functionality.</li>
+          <li><strong>Flashlight:</strong> Switched on and off directly; the flashlight needs no camera permission.</li>
+          <li><strong>Camera access:</strong> Used only by the Magnifier and QR scanner, and only while you have one of them open. The live preview is never recorded, stored, or shared.</li>
+          <li><strong>Microphone access:</strong> Used only while you use a sound-reactive feature (Clap Light, Sound Light, or music-reactive vibration), to measure claps or loudness in real time on your device. Audio is never recorded, stored, or transmitted.</li>
           <li><strong>Subscription state data:</strong> Product ID, offer token, purchase status, purchase token, purchase time, active subscription status, auto-renew status, and purchase metadata returned by Google Play Billing.</li>
         </ul>
         <p class="small">
@@ -451,7 +453,8 @@
       <section id="permissions" class="policy-section">
         <h2>3. Device Permissions</h2>
         <ul>
-          <li><strong>CAMERA:</strong> Required to control flashlight/torch hardware.</li>
+          <li><strong>CAMERA:</strong> Used only by the Magnifier and QR scanner, requested when you first open one of them.</li>
+          <li><strong>RECORD_AUDIO:</strong> Used only by sound-reactive features, requested when you first start one; audio is analysed on-device and never recorded.</li>
           <li><strong>FLASHLIGHT:</strong> Required to switch flashlight on/off.</li>
           <li><strong>INTERNET:</strong> Required for Google Play Billing interactions and related Play services behavior.</li>
         </ul>
